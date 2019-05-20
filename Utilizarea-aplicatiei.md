@@ -1,1 +1,1 @@
-descriere utilizare a aplicatiei
+utilizare
