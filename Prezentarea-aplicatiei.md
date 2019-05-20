@@ -1,3 +1,3 @@
-     #  Aplicație online pentru monitorizarea situației prezenței la cursuri / laboratoare
+     **Aplicație online pentru monitorizarea situației prezenței la cursuri / laboratoare**
 
     Aplicația permite realizarea prezenței online la activitățile asociate unui program academic – de exemplu, orele de curs/laborator/seminar pentru fiecare disciplină sau participările la probele unui concurs. Instrumentul va oferi suport atât pentru participanți (i.e. studenți), cât și pentru persoanele care doresc situația prezenței (e.g. responsabil de laborator, organizator de eveniment). Suplimentar, persoanelor prezente li se pot acorda punctaje și/sau li se pot asocia termeni de conținut (tag-uri) ori notițe. 
